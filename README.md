@@ -1,6 +1,8 @@
 # ShopAssist AI 🛍️
 ### AI-Powered E-Commerce Customer Support Assistant
 
+![ShopAssist AI Demo](demo.jpeg)
+
 ShopAssist AI is an AI-powered customer support assistant designed for e-commerce and Shopify stores. It uses **Cohere LLM, LangGraph, ChromaDB, RAG, and Gradio** to help customers with product discovery, inventory availability, order tracking, return eligibility, and store policies.
 
 The project follows a modular, multi-agent architecture in which a LangGraph Supervisor routes customer queries to specialized AI agents.
