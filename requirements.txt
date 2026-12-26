@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-cohere
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+gradio
+python-dotenv
+pytest
